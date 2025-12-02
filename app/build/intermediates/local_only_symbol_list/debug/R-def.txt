@@ -1,0 +1,26 @@
+R_DEF: Internal format may change without notice
+local
+color purple_primary
+drawable placeholder_game
+id btnAll
+id btnCompatible
+id btnLoad
+id etCpu
+id etGpu
+id etRam
+id etStorage
+id ivGameThumb
+id layoutSpecs
+id progressBar
+id rvGames
+id tvCompatibility
+id tvCount
+id tvDiscount
+id tvGameTitle
+id tvNormalPrice
+id tvSalePrice
+id tvTitle
+layout activity_main
+layout item_game
+string app_name
+style Theme.GameDeals

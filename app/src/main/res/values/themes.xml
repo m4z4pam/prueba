@@ -1,0 +1,5 @@
+<resources>
+    <style name="Theme.GameDeals" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/purple_primary</item>
+    </style>
+</resources>

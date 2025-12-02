@@ -1,0 +1,14 @@
+[
+    {
+        "merged": "com.gamedeals.app-merged_res-36:/layout_activity_main.xml.flat",
+        "source": "com.gamedeals.app-main-38:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.gamedeals.app-merged_res-36:/layout_item_game.xml.flat",
+        "source": "com.gamedeals.app-main-38:/layout/item_game.xml"
+    },
+    {
+        "merged": "com.gamedeals.app-merged_res-36:/drawable_placeholder_game.png.flat",
+        "source": "com.gamedeals.app-main-38:/drawable/placeholder_game.png"
+    }
+]
